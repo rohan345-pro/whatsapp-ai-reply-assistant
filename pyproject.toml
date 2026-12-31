@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whatsapp-ai-reply-assistant"
+version = "0.1.0"
+description = "Local WhatsApp reply drafts with Mistral AI and confirmed Meta Cloud API sending."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+whatsapp-ai-reply-assistant = "whatsapp_ai_reply_assistant.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["whatsapp_ai_reply_assistant*"]
